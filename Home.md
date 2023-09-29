@@ -1,6 +1,24 @@
 Welcome to the ProyectoFinal wiki!
 Nombre de la aplicación: 
+ Técnico en Programación 
 
+Funda Vida 
+
+2023 
+
+Integrantes: 
+
+-Marianna Montoya 
+
+-Ivonne Granados 
+
+-Emma Gaitan 
+
+Profesor: Esteban Rosales Mora 
+
+Proyecto Final: Primera parte 10% 
+
+Fecha de Entrega: jueves 28 de septiembre 
  Restaurante Pura Vida 
 
  
